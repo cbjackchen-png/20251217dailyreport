@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025年12月17日 金融市場日報｜洞察・解構・透視全球資產</title>
+    <meta name="description" content="2025年12月17日 金融市場日報｜洞察・解構・透視全球資產">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans TC', sans-serif; background-color: #f8fafc; color: #1e293b; }
+        /* 增加 scroll-padding-top 避免錨點跳轉時標題被導航列遮住 */
+        html { scroll-padding-top: 80px; }
+        .main-title { font-size: 3.125rem; }
+        .sub-title { font-size: 2.415rem; }
+        h2 { font-size: 1.2rem; }
+        h3.table-title { font-size: 1.125rem; }
+        p, td, li, thead th { font-size: 1rem; }
+        .gradient-text { background: linear-gradient(to right, #4f46e5, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .structured-analysis p { line-height: 1.75; }
+        
+        /* 設定為台灣習慣：紅漲綠跌 */
+        .text-up { color: #dc2626; } /* Red for up */
+        .text-down { color: #16a34a; } /* Green for down */
+        
+        .heatmap-keyword-text { font-weight: 700; font-size: 1.1rem; color: white; }
+        .date-range { font-size: 0.8rem; font-weight: 400; }
+        
+        /* Outlook Colors */
+        .outlook-positive { color: #dc2626; } /* Red */
+        .outlook-improving { color: #dc2626; } /* Red */
+        .outlook-negative { color: #16a34a; } /* Green */
+        .outlook-neutral-positive { color: #b45309; } /* Amber */
+        .outlook-neutral-negative { color: #15803d; } /* Dark Green */
+        
+        /* 隱藏導航列滾動條但保留功能 */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        @media (max-width: 768px) {
+            .main-title { font-size: 1.8rem; }
+            .sub-title { font-size: 1.3225rem; }
+            h2, h3.table-title, p, td, li, thead th { font-size: 1.2rem; }
+            .heatmap-keyword-text { font-size: 1.3rem; }
+            .date-range { font-size: 1rem; }
+        }
+        #downloadBtn { position: fixed; bottom: 2rem; right: 2rem; z-index: 50; }
+    </style>
+</head>
+<body class="text-slate-800 pt-16"> <!-- 增加 pt-16 為導航列留出空間 -->
+    <!-- 新增頂部凍結導航列 -->
+    <nav class="fixed top-0 left-0 w-full bg-white/95 backdrop-blur-sm shadow-md z-40 transition-all duration-300 border-b border-slate-200">
+        <div class="container mx-auto max-w-5xl px-4">
+            <div class="flex items-center justify-between md:justify-center h-16 overflow-x-auto no-scrollbar whitespace-nowrap space-x-2 md:space-x-8">
+                <a href="#market-pulse" class="px-3 py-2 text-sm font-bold text-slate-600 hover:text-indigo-600 hover:bg-indigo-50 rounded-lg transition-all">市場脈動</a>
+                <a href="#us-stock-structure" class="px-3 py-2 text-sm font-bold text-slate-600 hover:text-red-600 hover:bg-red-50 rounded-lg transition-all">美股結構</a>
+                <a href="#macro-bonds" class="px-3 py-2 text-sm font-bold text-slate-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-all">總經美債</a>
+                <a href="#energy-commodities" class="px-3 py-2 text-sm font-bold text-slate-600 hover:text-amber-600 hover:bg-amber-50 rounded-lg transition-all">能源商品</a>
+                <a href="#tw-stock-analysis" class="px-3 py-2 text-sm font-bold text-slate-600 hover:text-green-600 hover:bg-green-50 rounded-lg transition-all">台股盤勢</a>
+                <a href="#forex-trend" class="px-3 py-2 text-sm font-bold text-slate-600 hover:text-cyan-600 hover:bg-cyan-50 rounded-lg transition-all">匯率走勢</a>
+                <a href="#industry-outlook" class="px-3 py-2 text-sm font-bold text-slate-600 hover:text-purple-600 hover:bg-purple-50 rounded-lg transition-all">產業展望</a>
+            </div>
+        </div>
+    </nav>
+    <button id="downloadBtn" class="bg-indigo-600 text-white font-bold py-3 px-5 rounded-full shadow-lg hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 transition-all duration-300 ease-in-out flex items-center">
+        <i class="fa-solid fa-download mr-2"></i><span>下載日報</span>
+    </button>
+    <div class="container mx-auto max-w-5xl p-4 md:p-8">
+        <header class="text-center mb-12 mt-4">
+            <h1 class="main-title font-bold gradient-text">2025年12月17日 金融市場日報</h1>
+            <p class="sub-title font-semibold text-blue-600 mt-2">就業數據雜訊干擾引發觀望，特斯拉逆勢突圍創歷史新高</p>
+        </header>
+        <main class="space-y-12">
+            <!-- 1. 市場脈動 -->
+            <article id="market-pulse" class="bg-white p-6 md:p-8 rounded-2xl shadow-lg scroll-mt-24">
+                <h2 class="font-bold text-sky-600 flex items-center"><i class="fa-solid fa-chart-line mr-3"></i><strong>市場脈動</strong></h2>
+                <div class="mt-4 border-t border-slate-200 pt-4 md:grid md:grid-cols-2 md:gap-8">
+                    <div>
+                        <h3 class="table-title font-semibold text-slate-700 mb-4">新聞關鍵字熱度條</h3>
+                        <div class="space-y-3">
+                            <div class="w-full bg-slate-100 rounded-full">
+                                <div class="bg-red-500 text-center p-2 rounded-full" style="width: 100%">
+                                    <span class="heatmap-keyword-text">特斯拉創新高</span>
+                                </div>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full">
+                                <div class="bg-red-500 text-center p-2 rounded-full" style="width: 95%">
+                                    <span class="heatmap-keyword-text">就業數據雜訊</span>
+                                </div>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full">
+                                <div class="bg-orange-500 text-center p-2 rounded-full" style="width: 90%">
+                                    <span class="heatmap-keyword-text">油價重挫破底</span>
+                                </div>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full">
+                                <div class="bg-orange-500 text-center p-2 rounded-full" style="width: 85%">
+                                    <span class="heatmap-keyword-text">輝達聯手海力士</span>
+                                </div>
+                            </div>
+                             <div class="w-full bg-slate-100 rounded-full">
+                                <div class="bg-amber-500 text-center p-2 rounded-full" style="width: 78%">
+                                    <span class="heatmap-keyword-text">外資大賣台股</span>
+                                </div>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full">
+                                <div class="bg-amber-500 text-center p-2 rounded-full" style="width: 70%">
+                                    <span class="heatmap-keyword-text">美元走弱</span>
+                                </div>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full">
+                                <div class="bg-yellow-500 text-center p-2 rounded-full" style="width: 65%">
+                                    <span class="heatmap-keyword-text">金價反彈</span>
+                                </div>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full">
+                                <div class="bg-yellow-500 text-center p-2 rounded-full" style="width: 60%">
+                                    <span class="heatmap-keyword-text">蘋果產品擴張</span>
+                                </div>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full">
+                                <div class="bg-lime-500 text-center p-2 rounded-full" style="width: 55%">
+                                    <span class="heatmap-keyword-text">機器人計程車</span>
+                                </div>
+                            </div>
+                             <div class="w-full bg-slate-100 rounded-full">
+                                <div class="bg-lime-500 text-center p-2 rounded-full" style="width: 50%">
+                                    <span class="heatmap-keyword-text">Fed觀望通膨</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 md:mt-0">
+                        <h3 class="table-title font-semibold text-slate-700 mb-4">前一個交易日市場關鍵時間軸</h3>
+                        <div class="structured-analysis space-y-4">
+                             <p><span class="inline-block bg-gray-200 text-red-700 rounded-md px-2 py-1 text-xs font-bold mr-2">(美股盤前) 21:41</span>美國 11 月就業數據出爐，非農新增 6.4 萬人優於預期，但失業率升至 4.6% 創四年新高，數據嚴重扭曲與雜訊讓市場解讀分歧，Fed 決策難度增加。</p>
+                            <p><span class="inline-block bg-gray-200 text-gray-800 rounded-md px-2 py-1 text-xs font-bold mr-2">(美股盤中) 22:30</span>美股開盤後震盪，投資人消化好壞參半的經濟數據。能源股因油價重挫表現疲弱，拖累大盤。</p>
+                            <p><span class="inline-block bg-gray-200 text-green-700 rounded-md px-2 py-1 text-xs font-bold mr-2">(美股盤中) 05:32</span>能源市場賣壓湧現，WTI 與布蘭特原油雙雙大跌，布蘭特跌破 60 美元大關，創近五年低點，主要受供給過剩與地緣政治降溫影響。</p>
+                            <p><span class="inline-block bg-gray-200 text-red-700 rounded-md px-2 py-1 text-xs font-bold mr-2">(美股收盤) 05:49</span>特斯拉逆勢飆漲逾 3%，時隔一年再創歷史新高，市值重返全球第七；道瓊指數則因能源與醫療保健拖累，下跌逾 300 點。</p>
+                            <p><span class="inline-block bg-gray-200 text-gray-800 rounded-md px-2 py-1 text-xs font-bold mr-2">(台股盤前) 06:25</span>輝達宣布聯手 SK 海力士開發 AI 新型固態硬碟，為 AI 硬體供應鏈注入新話題，有望激勵相關概念股。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-8">
+                    <h3 class="table-title font-semibold text-slate-700 mb-4">台股盤前展望</h3>
+                    <div class="structured-analysis">
+                        <p><strong>外資大舉提款，台股短線承壓。</strong>昨日台股遭外資大賣 595 億元，指數重挫並失守月線，顯示外資在年底前調節壓力沈重。今日面臨美股跌多漲少的環境，加上美元轉弱台幣升值可能不利電子股匯兌收益，早盤恐仍有低檔測試壓力。</p>
+                        <p><strong>特斯拉創高與 AI 新應用成亮點。</strong>儘管大盤氣氛偏空，但美股特斯拉逆勢創高，機器人與自駕車概念股可望成為盤面資金避風港。此外，輝達與 SK 海力士合作開發 AI SSD 的消息，有機會激勵記憶體與高速傳輸相關族群表現，成為撐盤要角。</p>
+                        <p><strong>操作建議：避開能源，聚焦強勢題材。</strong>油價破底重挫能源類股，相關塑化個股宜保守看待。資金預期將轉向較不受景氣循環影響的特用題材，如特斯拉供應鏈、矽光子及特定具利多支撐的半導體個股。</p>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-500 mt-6 text-center">© 2025 Eagle Eye Insight Desk — 溯源  ‧  思辨  ‧  啟發</p>
+            </article>
+            <!-- 2. 美股收盤結構剖析 -->
+            <article id="us-stock-structure" class="bg-white p-6 md:p-8 rounded-2xl shadow-lg scroll-mt-24">
+                <h2 class="font-bold text-red-600 flex items-center"><i class="fa-solid fa-chart-pie mr-3"></i><strong>美股收盤結構剖析</strong></h2>
+                <div class="mt-4 border-t border-slate-200 pt-4">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-center">
+                            <thead>
+                                <tr class="bg-slate-100">
+                                    <th class="p-3 font-semibold text-slate-700">指標名稱</th>
+                                    <th class="p-3 font-semibold text-slate-700">最新收盤價</th>
+                                    <th class="p-3 font-semibold text-slate-700">日漲跌</th>
+                                    <th class="p-3 font-semibold text-slate-700">五日漲跌<br><span class="date-range">(12/10~12/16)</span></th>
+                                    <th class="p-3 font-semibold text-slate-700">月漲跌<br><span class="date-range">(11/14~12/16)</span></th>
+                                    <th class="p-3 font-semibold text-slate-700">季漲跌<br><span class="date-range">(09/15~12/16)</span></th>
+                                    <th class="p-3 font-semibold text-slate-700">年初至今<br><span class="date-range">(12/31~12/16)</span></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td class="p-3">道瓊工業指數</td><td class="p-3">48,114.26</td><td class="text-down p-3">-0.62%</td><td class="text-up p-3">+0.12%</td><td class="text-up p-3">+2.05%</td><td class="text-up p-3">+4.86%</td><td class="text-up p-3">+13.09%</td></tr>
+                                <tr><td class="p-3">標普500</td><td class="p-3">6,800.26</td><td class="text-down p-3">-0.24%</td><td class="text-down p-3">-1.25%</td><td class="text-up p-3">+0.98%</td><td class="text-up p-3">+2.80%</td><td class="text-up p-3">+15.62%</td></tr>
+                                <tr><td class="p-3">那斯達克</td><td class="p-3">23,111.46</td><td class="text-up p-3">+0.23%</td><td class="text-down p-3">-2.29%</td><td class="text-up p-3">+0.92%</td><td class="text-up p-3">+3.41%</td><td class="text-up p-3">+19.68%</td></tr>
+                                <tr><td class="p-3">費城半導體指數</td><td class="p-3">6,958.44</td><td class="text-down p-3">-0.46%</td><td class="text-down p-3">-6.82%</td><td class="text-up p-3">+2.16%</td><td class="text-up p-3">+14.83%</td><td class="text-up p-3">+39.73%</td></tr>
+                                <tr><td class="p-3">羅素2000</td><td class="p-3">2,519.30</td><td class="text-down p-3">-0.45%</td><td class="text-down p-3">-1.57%</td><td class="text-up p-3">+5.49%</td><td class="text-up p-3">+4.75%</td><td class="text-up p-3">+12.97%</td></tr>
+                                <tr><td class="p-3">歐洲Stoxx600</td><td class="p-3">579.80</td><td class="text-down p-3">-0.47%</td><td class="text-up p-3">+0.28%</td><td class="text-up p-3">+0.87%</td><td class="text-up p-3">+4.06%</td><td class="text-up p-3">+14.85%</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="text-xs text-slate-500 mt-2 text-right">資料來源: Yahoo Finance</p>
+                    <div class="mt-6 bg-amber-50 border-l-4 border-amber-400 p-6 rounded-lg">
+                        <p><strong class="text-green-700">分析師洞察：</strong></p>
+                        <p class="structured-analysis"><strong>就業數據雜訊偏高，市場轉向觀望 CPI。</strong>美國 11 月就業報告呈現「新增就業優於預期」但「失業率創四年新高」的矛盾現象。市場普遍認為數據受到政府關門後續扭曲影響，不足以改變 Fed 短期政策路徑。投資人情緒轉趨謹慎，靜待週四 CPI 數據以釐清通膨與經濟的真實樣貌，導致主要指數震盪整理。</p>
+                        <p class="mt-4 structured-analysis"><strong>特斯拉一枝獨秀，科技巨頭漲跌互見。</strong>在標普 11 大板塊中，能源股因油價重挫領跌，醫療保健表現亦弱。然而，特斯拉因 Robotaxi 展望樂觀及券商上調目標價，股價飆漲逾 3% 創歷史新高，帶動非必需消費板塊走強。科技巨頭中，Meta 與微軟收紅，輝達小漲，顯示資金在不確定性中仍偏好具備成長題材的大型科技股，而非全面撤出。</p>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-500 mt-6 text-center">© 2025 Eagle Eye Insight Desk — 溯源  ‧  思辨  ‧  啟發</p>
+            </article>
+            <!-- 3. 總體經濟與美債 -->
+            <article id="macro-bonds" class="bg-white p-6 md:p-8 rounded-2xl shadow-lg scroll-mt-24">
+                <h2 class="font-bold text-blue-600 flex items-center"><i class="fa-solid fa-landmark mr-3"></i><strong>總體經濟與美債</strong></h2>
+                <div class="mt-4 border-t border-slate-200 pt-4">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-center">
+                            <thead>
+                                <tr class="bg-slate-100">
+                                    <th class="p-3 font-semibold text-slate-700">指標名稱</th>
+                                    <th class="p-3 font-semibold text-slate-700">最新收盤價</th>
+                                    <th class="p-3 font-semibold text-slate-700">日漲跌</th>
+                                    <th class="p-3 font-semibold text-slate-700">五日漲跌<br><span class="date-range">(12/10~12/16)</span></th>
+                                    <th class="p-3 font-semibold text-slate-700">月漲跌<br><span class="date-range">(11/14~12/16)</span></th>
+                                    <th class="p-3 font-semibold text-slate-700">季漲跌<br><span class="date-range">(09/15~12/16)</span></th>
+                                    <th class="p-3 font-semibold text-slate-700">年初至今<br><span class="date-range">(12/31~12/16)</span></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td class="p-3">美國3月期殖利率</td><td class="p-3">3.55%</td><td class="text-up p-3">+0.70 bps</td><td class="text-down p-3">-4.80 bps</td><td class="text-down p-3">-24.30 bps</td><td class="text-down p-3">-35.50 bps</td><td class="text-down p-3">-66.30 bps</td></tr>
+                                <tr><td class="p-3">美國2年期殖利率</td><td class="p-3">3.69%</td><td class="text-down p-3">-4.00 bps</td><td class="text-down p-3">-6.40 bps</td><td class="text-down p-3">-4.20 bps</td><td class="text-up p-3">+9.10 bps</td><td class="text-down p-3">-68.70 bps</td></tr>
+                                <tr><td class="p-3">美國10年期殖利率</td><td class="p-3">4.15%</td><td class="text-down p-3">-3.30 bps</td><td class="text-down p-3">-1.50 bps</td><td class="text-up p-3">+0.10 bps</td><td class="text-up p-3">+11.50 bps</td><td class="text-down p-3">-42.40 bps</td></tr>
+                                <tr><td class="p-3">美國30年期殖利率</td><td class="p-3">4.82%</td><td class="text-down p-3">-2.70 bps</td><td class="text-up p-3">+2.70 bps</td><td class="text-up p-3">+7.70 bps</td><td class="text-up p-3">+16.80 bps</td><td class="text-up p-3">+3.80 bps</td></tr>
+                                <tr><td class="p-3">高收益債券ETF(HYG)</td><td class="p-3">80.66</td><td class="text-up p-3">+0.06%</td><td class="text-down p-3">-0.09%</td><td class="text-up p-3">+0.55%</td><td class="text-down p-3">-0.65%</td><td class="text-up p-3">+2.56%</td></tr>
+                                <tr><td class="p-3">新興市場美元債ETF(EMB)</td><td class="p-3">96.65</td><td class="text-up p-3">+0.27%</td><td class="text-up p-3">+0.43%</td><td class="text-up p-3">+0.71%</td><td class="text-up p-3">+1.11%</td><td class="text-up p-3">+8.55%</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="text-xs text-slate-500 mt-2 text-right">資料來源: Yahoo Finance</p>
+                    <div class="mt-6 bg-amber-50 border-l-4 border-amber-400 p-6 rounded-lg">
+                        <p><strong class="text-green-700">分析師洞察：</strong></p>
+                        <p class="structured-analysis"><strong>失業率攀升壓低殖利率，降息預期仍存。</strong>儘管非農就業新增人數優於預期，但失業率上升至 4.6% 觸動了市場對經濟放緩的敏感神經。2 年期與 10 年期美債殖利率分別下滑 4.0 bps 與 3.3 bps，反映市場定價 2026 年仍有降息空間。目前期貨市場顯示 1 月降息機率約為 24%，投資人正等待通膨數據進一步指引。</p>
+                        <p class="mt-4 structured-analysis"><strong>信用市場持穩，資金尋求收益。</strong>在股市震盪之際，債券市場表現相對穩定。高收益債 (HYG) 與新興市場債 (EMB) 均呈現小幅上漲，顯示在公債殖利率回落的環境下，追求收益的買盤依然存在，且並未過度擔憂系統性違約風險。</p>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-500 mt-6 text-center">© 2025 Eagle Eye Insight Desk — 溯源  ‧  思辨  ‧  啟發</p>
+            </article>
+            <!-- 4. 能源與商品市場 -->
+            <article id="energy-commodities" class="bg-white p-6 md:p-8 rounded-2xl shadow-lg scroll-mt-24">
+                <h2 class="font-bold text-amber-600 flex items-center"><i class="fa-solid fa-fire-flame-simple mr-3"></i><strong>能源與商品市場</strong></h2>
+                <div class="mt-4 border-t border-slate-200 pt-4">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-center">
+                            <thead>
+                                <tr class="bg-slate-100">
+                                    <th class="p-3 font-semibold text-slate-700">指標名稱</th>
+                                    <th class="p-3 font-semibold text-slate-700">最新收盤價</th>
+                                    <th class="p-3 font-semibold text-slate-700">日漲跌</th>
+                                    <th class="p-3 font-semibold text-slate-700">五日漲跌<br><span class="date-range">(12/10~12/16)</span></th>
+                                    <th class="p-3 font-semibold text-slate-700">月漲跌<br><span class="date-range">(11/14~12/16)</span></th>
+                                    <th class="p-3 font-semibold text-slate-700">季漲跌<br><span class="date-range">(09/15~12/16)</span></th>
+                                    <th class="p-3 font-semibold text-slate-700">年初至今<br><span class="date-range">(12/31~12/16)</span></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td class="p-3">WTI原油</td><td class="p-3">55.17</td><td class="text-down p-3">-2.90%</td><td class="text-down p-3">-5.63%</td><td class="text-down p-3">-8.19%</td><td class="text-down p-3">-12.84%</td><td class="text-down p-3">-23.08%</td></tr>
+                                <tr><td class="p-3">布蘭特原油</td><td class="p-3">58.87</td><td class="text-down p-3">-2.79%</td><td class="text-down p-3">-5.37%</td><td class="text-down p-3">-8.57%</td><td class="text-down p-3">-12.71%</td><td class="text-down p-3">-21.13%</td></tr>
+                                <tr><td class="p-3">黃金期貨</td><td class="p-3">4,332.20</td><td class="text-up p-3">+0.59%</td><td class="text-up p-3">+3.24%</td><td class="text-up p-3">+5.98%</td><td class="text-up p-3">+17.65%</td><td class="text-up p-3">+64.77%</td></tr>
+                                <tr><td class="p-3">基礎金屬ETF (DBB)</td><td class="p-3">22.13</td><td class="text-down p-3">-0.41%</td><td class="text-down p-3">-0.45%</td><td class="text-up p-3">+2.55%</td><td class="text-up p-3">+7.64%</td><td class="text-up p-3">+17.40%</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="text-xs text-slate-500 mt-2 text-right">資料來源: Yahoo Finance</p>
+                    <div class="mt-6 bg-amber-50 border-l-4 border-amber-400 p-6 rounded-lg">
+                        <p><strong class="text-green-700">分析師洞察：</strong></p>
+                        <p class="structured-analysis"><strong>供給過剩烏雲籠罩，油價重挫破底。</strong>國際油價遭遇沈重賣壓，布蘭特原油跌破 60 美元關卡，創近五年新低。市場主要反映全球原油供給過剩的預期，加上地緣政治風險（烏克蘭和平談判）可能降溫，導致風險溢價消退。能源股也因此成為美股表現最差的板塊。</p>
+                        <p class="mt-4 structured-analysis"><strong>避險需求與降息預期支撐金價。</strong>相對於油價的崩跌，黃金持續展現韌性。受惠於就業數據疲軟帶來的降息想像空間，以及美元轉弱，黃金期貨逆勢上漲 0.59%，守穩 4,300 美元之上，顯示市場在經濟前景不明時，仍將黃金視為重要的配置資產。</p>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-500 mt-6 text-center">© 2025 Eagle Eye Insight Desk — 溯源  ‧  思辨  ‧  啟發</p>
+            </article>
+            <!-- 5. 台股盤勢解析 -->
+            <article id="tw-stock-analysis" class="bg-white p-6 md:p-8 rounded-2xl shadow-lg scroll-mt-24">
+                <h2 class="font-bold text-green-600 flex items-center"><i class="fa-solid fa-mountain-sun mr-3"></i><strong>台股盤勢解析</strong></h2>
+                <div class="mt-4 border-t border-slate-200 pt-4">
+                    <div class="overflow-x-auto mb-8">
+                        <table class="w-full text-center">
+                            <thead>
+                                <tr class="bg-slate-100">
+                                    <th class="p-3 font-semibold text-slate-700">指標名稱</th>
+                                    <th class="p-3 font-semibold text-slate-700">最新收盤價</th>
+                                    <th class="p-3 font-semibold text-slate-700">日漲跌</th>
+                                    <th class="p-3 font-semibold text-slate-700">五日漲跌<br><span class="date-range">(12/10~12/16)</span></th>
+                                    <th class="p-3 font-semibold text-slate-700">月漲跌<br><span class="date-range">(11/14~12/16)</span></th>
+                                    <th class="p-3 font-semibold text-slate-700">季漲跌<br><span class="date-range">(09/15~12/16)</span></th>
+                                    <th class="p-3 font-semibold text-slate-700">年初至今<br><span class="date-range">(12/31~12/16)</span></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td class="p-3">台灣加權指數</td><td class="p-3">27,536.66</td><td class="text-down p-3">-1.19%</td><td class="text-down p-3">-3.04%</td><td class="text-up p-3">+0.51%</td><td class="text-up p-3">+8.60%</td><td class="text-up p-3">+19.54%</td></tr>
+                                <tr><td class="p-3">日經225</td><td class="p-3">49,383.29</td><td class="text-down p-3">-1.56%</td><td class="text-down p-3">-2.41%</td><td class="text-down p-3">-1.97%</td><td class="text-up p-3">+10.31%</td><td class="text-up p-3">+23.78%</td></tr>
+                                <tr><td class="p-3">香港恆生指數</td><td class="p-3">25,235.41</td><td class="text-down p-3">-1.54%</td><td class="text-down p-3">-1.20%</td><td class="text-down p-3">-5.03%</td><td class="text-down p-3">-4.58%</td><td class="text-up p-3">+25.80%</td></tr>
+                                <tr><td class="p-3">韓國KOSPI</td><td class="p-3">3,999.13</td><td class="text-down p-3">-2.24%</td><td class="text-down p-3">-3.29%</td><td class="text-down p-3">-0.31%</td><td class="text-up p-3">+17.37%</td><td class="text-up p-3">+66.67%</td></tr>
+                                <tr><td class="p-3">印度SENSEX</td><td class="p-3">84,679.86</td><td class="text-down p-3">-0.63%</td><td class="text-up p-3">+0.34%</td><td class="text-up p-3">+0.14%</td><td class="text-up p-3">+3.54%</td><td class="text-up p-3">+8.37%</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="text-xs text-slate-500 mt-2 text-right">資料來源: Yahoo Finance</p>
+                    <div class="overflow-x-auto mt-8">
+                        <table class="w-full text-center">
+                            <thead>
+                                <tr class="bg-slate-100">
+                                    <th class="p-3 font-semibold text-slate-700">法人</th>
+                                    <th class="p-3 font-semibold text-slate-700">本日買賣超(億)</th>
+                                    <th class="p-3 font-semibold text-slate-700">近5日增減(億)</th>
+                                    <th class="p-3 font-semibold text-slate-700">近20日增減(億)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td class="p-3">外資</td><td class="text-down p-3">-595.01</td><td class="text-down p-3">-912.42</td><td class="text-down p-3">-1517.56</td></tr>
+                                <tr><td class="p-3">自營商</td><td class="text-down p-3">-149.24</td><td class="text-down p-3">-83.87</td><td class="text-up p-3">+103.09</td></tr>
+                                <tr><td class="p-3">投信</td><td class="text-up p-3">+33.43</td><td class="text-up p-3">+70.38</td><td class="text-up p-3">+375.21</td></tr>
+                                <tr><td class="p-3 font-bold">總計</td><td class="text-down p-3 font-bold">-710.82</td><td class="text-down p-3 font-bold">-925.91</td><td class="text-down p-3">-1039.26</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="text-xs text-slate-500 mt-2 text-right">資料來源:交易所資料整理</p>
+                    <div class="mt-6 bg-amber-50 border-l-4 border-amber-400 p-6 rounded-lg">
+                        <p><strong class="text-green-700">分析師洞察：</strong></p>
+                        <div class="structured-analysis">
+                            <p><strong>外資狠拋 595 億，台股重挫失守月線。</strong>台股近日在股匯雙殺下表現疲弱，外資單日大舉賣超 595.01 億元，近五日累計賣超逾 900 億元，成為壓垮指數的主因。大型權值股如台積電、鴻海持續遭提款，大盤回測季線支撐壓力大增。籌碼面上，僅投信站在買方，內資獨木難支。</p>
+                            <p class="mt-4"><strong>留意特斯拉與矽光子題材。</strong>雖然大環境偏空，但盤面仍有亮點。特斯拉股價創高有望帶動車用電子與機器人供應鏈；輝達與 SK 海力士開發新型 SSD 則利好記憶體與高速傳輸族群。此外，薄膜電感漲價題材與矽光子概念股相對強勢，短線資金可能在這些特定族群尋找機會。</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-500 mt-6 text-center">© 2025 Eagle Eye Insight Desk — 溯源  ‧  思辨  ‧  啟發</p>
+            </article>
+            <!-- 6. 台幣與美元走勢 -->
+            <article id="forex-trend" class="bg-white p-6 md:p-8 rounded-2xl shadow-lg scroll-mt-24">
+                <h2 class="font-bold text-cyan-600 flex items-center"><i class="fa-solid fa-dollar-sign mr-3"></i><strong>台幣與美元走勢</strong></h2>
+                <div class="mt-4 border-t border-slate-200 pt-4">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-center">
+                            <thead>
+                                <tr class="bg-slate-100">
+                                    <th class="p-3 font-semibold text-slate-700">指標名稱</th>
+                                    <th class="p-3 font-semibold text-slate-700">最新收盤價</th>
+                                    <th class="p-3 font-semibold text-slate-700">日漲跌</th>
+                                    <th class="p-3 font-semibold text-slate-700">五日漲跌<br><span class="date-range">(12/10~12/16)</span></th>
+                                    <th class="p-3 font-semibold text-slate-700">月漲跌<br><span class="date-range">(11/14~12/16)</span></th>
+                                    <th class="p-3 font-semibold text-slate-700">季漲跌<br><span class="date-range">(09/15~12/16)</span></th>
+                                    <th class="p-3 font-semibold text-slate-700">年初至今<br><span class="date-range">(12/31~12/16)</span></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td class="p-3">美元指數</td><td class="p-3">98.22</td><td class="text-down p-3">-0.09%</td><td class="text-down p-3">-0.58%</td><td class="text-down p-3">-1.06%</td><td class="text-up p-3">+0.94%</td><td class="text-down p-3">-9.47%</td></tr>
+                                <tr><td class="p-3">美元兌台幣</td><td class="p-3">31.47</td><td class="text-up p-3">+0.1479元</td><td class="text-up p-3">+0.3170元</td><td class="text-up p-3">+0.3431元</td><td class="text-up p-3">+1.1831元</td><td class="text-down p-3">-1.2920元</td></tr>
+                                <tr><td class="p-3">歐元兌美元</td><td class="p-3">1.18</td><td class="text-up p-3">+0.11%</td><td class="text-up p-3">+1.05%</td><td class="text-up p-3">+1.02%</td><td class="text-up p-3">+0.21%</td><td class="text-up p-3">+12.92%</td></tr>
+                                <tr><td class="p-3">美元兌日圓</td><td class="p-3">154.72</td><td class="text-down p-3">-0.75%</td><td class="text-down p-3">-1.35%</td><td class="text-up p-3">+0.05%</td><td class="text-up p-3">+4.77%</td><td class="text-down p-3">-1.45%</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="text-xs text-slate-500 mt-2 text-right">資料來源: Yahoo Finance</p>
+                    <div class="mt-6 bg-amber-50 border-l-4 border-amber-400 p-6 rounded-lg">
+                        <p><strong class="text-green-700">分析師洞察：</strong></p>
+                        <div class="structured-analysis">
+                            <p><strong>經濟數據疲軟壓抑美元，日圓表現強勢。</strong>受到美國就業與製造業數據轉弱影響，美元指數小幅回落至 98.22。日圓受惠於美元走弱及市場對日本央行升息的預期，單日升值 0.75%。歐元則在數位稅爭議與經濟數據間拉鋸，小幅升值。</p>
+                            <p class="mt-4"><strong>外資匯出，台幣獨憔悴。</strong>與美元走弱形成對比，新台幣受制於外資在台股的大舉賣超與匯出，單日重貶近 1.5 角，收在 31.47 元，創七個多月新低，成為最弱亞幣之一。短線需觀察外資賣壓何時減緩，以及央行是否會在關鍵價位進場調節。</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-500 mt-6 text-center">© 2025 Eagle Eye Insight Desk — 溯源  ‧  思辨  ‧  啟發</p>
+            </article>
+            <!-- 7. 產業多空展望 -->
+            <article id="industry-outlook" class="bg-white p-6 md:p-8 rounded-2xl shadow-lg scroll-mt-24">
+                <h2 class="font-bold text-purple-600 flex items-center"><i class="fa-solid fa-industry mr-3"></i><strong>產業多空展望</strong></h2>
+                <div class="mt-4 border-t border-slate-200 pt-4 space-y-10">
+                    <!-- Buy 1 -->
+                    <div>
+                        <h3 class="table-title font-bold mb-4">Southwest Airlines (LUV) <span class="outlook-positive font-bold">展望正向</span></h3>
+                        <div class="overflow-x-auto">
+                            <table class="w-full">
+                                <tbody>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600 w-1/3">策略升級</td><td class="p-3">Barclays 將其評級調升至「增持」，並點名為 2026 年核心投資標的，看好其商業策略轉型帶來的獲利潛力。</td></tr>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600">股價反應</td><td class="p-3">受利多消息激勵，股價上漲 1.08% 收在 42.17 美元，創下 52 週新高，顯示市場對其轉型計畫給予高度肯定。</td></tr>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600">基本面</td><td class="p-3">營運效率提升與燃油成本因油價大跌而降低，雙重利多將有助於改善獲利結構。</td></tr>
+                                    <tr><td class="p-3 font-semibold text-slate-600">技術面</td><td class="p-3">股價沿均線強勢上攻，呈現多頭排列，短線動能強勁。</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 text-right">資料來源: Tradingview.com</p>
+                    </div>
+                    <!-- Buy 2 -->
+                    <div>
+                        <h3 class="table-title font-bold mb-4">Circle Internet Group (CRCL) <span class="outlook-positive font-bold">展望正向</span></h3>
+                        <div class="overflow-x-auto">
+                            <table class="w-full">
+                                <tbody>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600 w-1/3">支付合作</td><td class="p-3">Visa 宣布允許美國合作夥伴使用 Circle 的 USDC 穩定幣進行結算，大幅拓展了穩定幣的實際應用場景。</td></tr>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600">市場情緒</td><td class="p-3">股價單日飆漲 9.99% 至 83.0 美元，顯示投資人對於加密貨幣與傳統金融融合的樂觀預期。</td></tr>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600">未來潛力</td><td class="p-3">隨著支付巨頭的採用，USDC 的流通量與交易手續費收入有望顯著增長，穩固其市場地位。</td></tr>
+                                    <tr><td class="p-3 font-semibold text-slate-600">技術面</td><td class="p-3">長紅 K 棒帶量突破，強勢表態，後續可留意量能是否延續。</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 text-right">資料來源: Tradingview.com</p>
+                    </div>
+                    <!-- Buy 3 -->
+                     <div>
+                        <h3 class="table-title font-bold mb-4">Estee Lauder (EL) <span class="outlook-positive font-bold">展望正向</span></h3>
+                        <div class="overflow-x-auto">
+                            <table class="w-full">
+                                <tbody>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600 w-1/3">法人按讚</td><td class="p-3">美國銀行將其納入「US 1 List」，並列為 2026 年美妝產業首選股，評等維持「買進」。</td></tr>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600">股價表現</td><td class="p-3">股價上漲 3.33% 收在 104.39 美元，擺脫近期頹勢，顯示法人資金開始逢低佈局。</td></tr>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600">基本面</td><td class="p-3">中國市場需求復甦預期以及公司內部的成本控管措施，有望在 2026 年帶來獲利轉機。</td></tr>
+                                    <tr><td class="p-3 font-semibold text-slate-600">技術面</td><td class="p-3">底部出量反彈，站回短均線，有機會築底回升。</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 text-right">資料來源: Tradingview.com</p>
+                    </div>
+                    <!-- Sell 1 / Negative -->
+                    <div>
+                        <h3 class="table-title font-bold mb-4">Halliburton (HAL) <span class="outlook-negative font-bold">展望保守</span></h3>
+                        <div class="overflow-x-auto">
+                            <table class="w-full">
+                                <tbody>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600 w-1/3">油價衝擊</td><td class="p-3">國際油價重挫創低，直接衝擊能源探勘與開採需求，市場擔憂油服公司營收將大幅縮水。</td></tr>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600">股價反應</td><td class="p-3">股價下跌 4.29% 收在 27.19 美元，與其他能源股同步走弱，成為盤面弱勢指標。</td></tr>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600">產業逆風</td><td class="p-3">供給過剩與全球經濟放緩的雙重壓力下，能源資本支出恐遭削減，對 Halliburton 構成中期利空。</td></tr>
+                                    <tr><td class="p-3 font-semibold text-slate-600">技術面</td><td class="p-3">股價破底翻空，均線呈現空頭排列，下檔支撐未明，建議避開。</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 text-right">資料來源: Tradingview.com</p>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-500 mt-6 text-center">© 2025 Eagle Eye Insight Desk — 溯源  ‧  思辨  ‧  啟發</p>
+            </article>
+        </main>
+    </div>
+    <script id="downloadScript">
+        const downloadBtn = document.getElementById('downloadBtn');
+        if (downloadBtn) {
+            downloadBtn.addEventListener('click', () => {
+                const mainTitle = document.querySelector('h1.main-title');
+                let dateStr = '20251217';
+                const htmlContent = document.documentElement.outerHTML;
+                const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `${dateStr}_financial_report.html`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+            });
+        }
+    </script>
+</body>
+</html>
